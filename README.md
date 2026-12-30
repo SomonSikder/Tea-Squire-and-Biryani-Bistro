@@ -1,42 +1,37 @@
-## tea-squire-and-biryani-bistro-liqcthtyp.vercel.app
+# Tea Squire and Biryani Bistro
 
-### Features:
+React restaurant web application with shopping cart and checkout flow.
 
----
+## Live site
 
-##### Here's features included in this project
+https://tea-squire-and-biryani-bistro.vercel.app
 
-- Add to cart functionality
-- Shopping cart functionality
-- Product Filtering functionality
-- Product page
+## Features
+
+- Add to cart and shopping cart
+- Product filtering
+- Product pages
 - Cart and checkout page
 - Contact page
-- Login and Register page
-- Awesome modern minimalist UI
+- Login and register pages
+- Modern minimalist UI
 
-### Technologies Used:
+## Technologies
 
----
+- React.js
+- Redux Toolkit
+- Reactstrap
+- CSS
 
-1. React.js
-2. Redux Toolkit
-3. ReactStrap
-4. CSS
+## Run locally
 
-### How to start?
-
----
-
-##### To start the project along with me just download the start-up file and run available script
-
-```javascript
-// first install all necessary dependencies
-
-npm i
-
-// next run
-
+```bash
+npm install
 npm start
-
 ```
+
+Open http://localhost:3000 in your browser.
+
+## Author
+
+Mohammad Somon Sikder — https://github.com/SomonSikder
